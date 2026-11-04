@@ -5,6 +5,7 @@ import Fruits from "./Fruits"
 import MsgBox from "./MsgBox"
 import Click from "./Click"
 import Form from "./Form"
+import Counter from "./Counter"
 
 function App(){
 
@@ -33,7 +34,9 @@ function App(){
 
       {/* <Click/> */}
 
-      <Form/>
+      {/* <Form/> */}
+
+      <Counter/>
 
     </div>
   )
