@@ -1,13 +1,13 @@
 import React from "react";
 
-function Product(){
+function Product({phone, price}){
 
-    return(
-        <>
-        <h4>Title</h4>
-        <p>Product Description</p>
-        </>
-    )
+        return(
+            <>
+                <h2>{phone}</h2>
+                <p>{price}</p>
+            </>
+        )
 }
 
 

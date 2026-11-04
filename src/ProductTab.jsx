@@ -1,14 +1,17 @@
-import Product from "./Product"
+import Product from "./Product";
 
-function ProductTab(){
-
-    return(
+function ProductTab({ phone, price }) {
+    return (
         <>
-            <Product/>
-            <Product/>
-            <Product/> 
+            {phone.map((item,index)=>(
+                <Product 
+                key = {index}
+                phone = {item}
+                price= {price[index]}
+                />
+            ))}
         </>
-    )
+    );
 }
 
 export default ProductTab;
