@@ -10,6 +10,7 @@ import Array from "./Array"
 import Form from "./Form"
 import CommentsForm from "./CommentsForm"
 import SignupForm from "./SignupForm"
+import UEffect from "./UEffect"
 
 function App(){
 
@@ -52,8 +53,9 @@ let animals = ["Lion", "Tiger", "Elephant", "Leopard", "Cheetah", "Wolf", "Fox",
 
       {/* <CommentsForm/> */}
 
-      <SignupForm/>
+      {/* <SignupForm/> */}
 
+      <UEffect/>
       
       
     </div>
