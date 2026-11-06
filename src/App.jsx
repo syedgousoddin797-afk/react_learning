@@ -4,8 +4,12 @@ import ProductTab from "./ProductTab"
 import Fruits from "./Fruits"
 import MsgBox from "./MsgBox"
 import Click from "./Click"
-import Form from "./Form"
 import Counter from "./Counter"
+import LudoBoard from "./LudoBoard"
+import Array from "./Array"
+import Form from "./Form"
+import CommentsForm from "./CommentsForm"
+import SignupForm from "./SignupForm"
 
 function App(){
 
@@ -17,6 +21,8 @@ function App(){
       {name:"pinapple",price:80,emojy:"🍍"},
       {name:"orange",price:120,emojy:"🍊"}
   ]
+
+let animals = ["Lion", "Tiger", "Elephant", "Leopard", "Cheetah", "Wolf", "Fox", "Dog", "Cat", "Cow", "Buffalo", "Horse", "Donkey", "Goat", "Sheep", "Deer", "Bear", "Monkey", "Gorilla", "Zebra", "Giraffe", "Kangaroo", "Panda", "Rabbit", "Squirrel", "Camel", "Rhinoceros", "Hippopotamus", "Crocodile", "Snake", "Lizard", "Turtle", "Eagle", "Parrot", "Peacock", "Owl", "Penguin", "Sparrow", "Crow", "Duck", "Hen", "Ostrich", "Flamingo", "Dolphin", "Whale", "Shark", "Octopus", "Jellyfish", "Crab", "Lobster"];
 
 
 
@@ -36,8 +42,20 @@ function App(){
 
       {/* <Form/> */}
 
-      <Counter/>
+      {/* <Counter/> */}
 
+      {/* <LudoBoard/> */}
+
+      {/* <Array animals={animals}/> */}
+
+      {/* <Form/> */}
+
+      {/* <CommentsForm/> */}
+
+      <SignupForm/>
+
+      
+      
     </div>
   )
 }
